@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Maheshwari Asary | Senior HR Business Partner</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Literata:opsz,wght@7..72,400;7..72,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F3F6F5; --surface:#FFFFFF; --ink:#16302E; --muted:#51655F; --line:#CBD8D4;
+  --brand:#0E5A55; --brand-ink:#FFFFFF; --mark:#E8A317; --bar:#BFD9D3;
+  box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#10201F; --surface:#17302E; --ink:#E6F0ED; --muted:#9DB5AE; --line:#2B4742;
+    --brand:#5FC4B8; --brand-ink:#0B1F1D; --mark:#F0B73A; --bar:#2A5650; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#10201F; --surface:#17302E; --ink:#E6F0ED; --muted:#9DB5AE; --line:#2B4742;
+  --brand:#5FC4B8; --brand-ink:#0B1F1D; --mark:#F0B73A; --bar:#2A5650; color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Literata",Georgia,serif}
+h1,h2,h3{font-family:"Bricolage Grotesque","Segoe UI",Arial,sans-serif;line-height:1.1;margin:0}
+a{color:var(--brand)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--mark);outline-offset:3px}
+.wrap{max-width:860px;margin:0 auto;padding:0 22px}
+header.hero{padding:64px 0 48px;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(2.6rem,9vw,4.8rem);font-weight:700;letter-spacing:-.02em}
+.role{font:500 clamp(1.1rem,3.5vw,1.4rem)/1.3 "Bricolage Grotesque",sans-serif;color:var(--brand);margin:14px 0 0}
+.summary{max-width:62ch;margin:24px 0 0;color:var(--ink)}
+.contact{display:flex;flex-wrap:wrap;gap:10px;margin:28px 0 0;padding:0;list-style:none}
+.contact a{display:inline-block;padding:10px 16px;border:1.5px solid var(--brand);border-radius:999px;text-decoration:none;font:500 .95rem "Bricolage Grotesque",sans-serif}
+.contact a.primary{background:var(--brand);color:var(--brand-ink)}
+.facts{display:flex;flex-wrap:wrap;gap:28px;margin:36px 0 0;padding:0;list-style:none}
+.facts li{font-size:.92rem;color:var(--muted)}
+.facts strong{display:block;font:700 2rem/1 "Bricolage Grotesque",sans-serif;color:var(--ink)}
+section{padding:52px 0 8px}
+h2{font-size:clamp(1.7rem,5vw,2.3rem);margin-bottom:8px}
+.lede{color:var(--muted);margin:0 0 28px;max-width:60ch}
+/* timeline */
+.tl{list-style:none;margin:0;padding:0 0 0 22px;border-left:2px solid var(--line)}
+.tl>li{position:relative;padding:0 0 30px 18px}
+.tl>li::before{content:"";position:absolute;left:-30px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--brand)}
+.tl>li.now::before{background:var(--mark);border-color:var(--mark)}
+.tl h3{font-size:1.25rem}
+.org{color:var(--muted);font-size:.95rem;margin:4px 0 0}
+.span{height:6px;border-radius:3px;background:var(--bar);margin:12px 0 0;max-width:420px}
+.span i{display:block;height:100%;border-radius:3px;background:var(--brand)}
+.tl ul{margin:14px 0 0;padding-left:20px}
+.tl li li{margin:0 0 6px}
+details{margin-top:10px}
+summary{cursor:pointer;color:var(--brand);font:500 .95rem "Bricolage Grotesque",sans-serif}
+/* strengths */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px}
+.box h3{font-size:1.1rem;margin-bottom:10px}
+.box ul{margin:0;padding-left:18px}
+.box li{margin:0 0 5px}
+.wins{margin:0;padding:0;list-style:none}
+.wins li{padding:14px 0;border-top:1px solid var(--line)}
+.wins li:first-child{border-top:0;padding-top:0}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+dl{margin:0}dt{font:700 1rem "Bricolage Grotesque",sans-serif;margin-top:10px}dd{margin:2px 0 0;color:var(--muted)}
+footer{margin-top:56px;padding:28px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}
+.jump{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0;padding:18px 0;list-style:none;border-bottom:1px solid var(--line)}
+.jump a{font:500 .95rem "Bricolage Grotesque",sans-serif;text-decoration:none;color:var(--ink)}
+.jump a:hover{color:var(--brand);text-decoration:underline}
+.path{display:flex;overflow-x:auto;margin:0;padding:0 0 14px;list-style:none}
+.path li{flex:0 0 160px;position:relative;padding:18px 12px 0 0}
+.path li::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--brand)}
+.path li:last-child::before{background:var(--mark)}
+.path span{display:block;font:700 1rem/1.25 "Bricolage Grotesque",sans-serif}
+.path b{display:block;margin-top:4px;font-weight:400;font-size:.85rem;line-height:1.4;color:var(--muted)}
+.box a{overflow-wrap:anywhere}
+.box p{margin:0}
+.open{margin:28px 0 0;padding:12px 16px;border-left:4px solid var(--mark);background:var(--surface);max-width:62ch;font-size:.95rem}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <h1>Maheshwari Asary</h1>
+  <p class="role">Senior HR Business Partner, HR operations, HRIS and digital transformation, payroll, compliance and finance coordination</p>
+  <p class="summary">I have spent 13 years in HR and business operations at technology and services companies. I connect people strategy to business goals, keep payroll, including global payroll, and compliance audit-ready, manage client accounts against their SLAs, and support the finance work that keeps teams running: budgets, billing, invoice audits and workforce planning.</p>
+  <ul class="contact">
+    <li><a class="primary" href="mailto:mamahiway.09@gmail.com">Email me</a></li>
+    <li><a href="https://linkedin.com/in/maheshwari-asary-b8327b3b5" rel="noopener">LinkedIn</a></li>
+    <li><a href="tel:+918882698142">+91 88826 98142</a></li>
+  </ul>
+  <p class="open">Open to roles in India and abroad, and happy to relocate anywhere. I’m an Indian citizen with work authorization in India only, so roles abroad would need visa sponsorship.</p>
+  <ul class="facts">
+    <li><strong>13</strong>years in HR</li>
+    <li><strong>500+</strong>employees on payroll</li>
+    <li><strong>8+</strong>client accounts handled</li>
+    <li><strong>3 days</strong>billing turnaround</li>
+    <li><strong>5</strong>organisations</li>
+    <li><strong>4</strong>languages</li>
+    <li><strong>Noida</strong>India</li>
+  </ul>
+</div></header>
+
+<main class="wrap">
+<nav aria-label="Page sections"><ul class="jump"><li><a href="#path">Career path</a></li><li><a href="#experience">Experience</a></li><li><a href="#strengths">What I do</a></li><li><a href="#global">Global work</a></li><li><a href="#results">Results</a></li><li><a href="#billing">Billing audit</a></li><li><a href="#background">Background</a></li><li><a href="#contact">Contact</a></li></ul></nav>
+<section id="path">
+  <h2>Career path</h2>
+  <p class="lede">Eight steps from HR recruiter in 2013 to senior manager today. Scroll sideways to see them all.</p>
+  <ol class="path">
+    <li><span>HR Recruiter</span><b>Mas Call Net, from 2013</b></li>
+    <li><span>HR Executive</span><b>Mas Call Net</b></li>
+    <li><span>Senior HR Executive</span><b>Mas Call Net, to 2016</b></li>
+    <li><span>Sr. Executive, HR</span><b>Premier Shield, 2016</b></li>
+    <li><span>Assistant Manager, HR</span><b>Premier Shield, to 2018</b></li>
+    <li><span>HR Business Partner</span><b>Securajob, 2018 to 2020</b></li>
+    <li><span>Assistant Manager, HR</span><b>Datar, 2020 to 2021</b></li>
+    <li><span>Senior Manager, HRBP</span><b>9Yards, 2021 to now</b></li>
+  </ol>
+</section>
+<section id="experience">
+  <h2>Experience</h2>
+  <p class="lede">From recruiter to senior manager. The bar under each role shows its length relative to my current one.</p>
+  <ol class="tl">
+    <li class="now">
+      <h3>Senior Manager, HR Business Partner</h3>
+      <p class="org">9Yards IT Technology Pvt. Ltd., Noida. Oct 2021 to present</p>
+      <div class="span"><i style="width:100%"></i></div>
+      <ul>
+        <li>Partner with leadership to align HR initiatives with business goals.</li>
+        <li>Run HR operations end to end: onboarding, employee lifecycle and policy rollout.</li>
+        <li>Create the company’s HR policies for India, implement them, validate them against labour law and keep the documentation.</li>
+        <li>Handle payroll for 500+ employees, including global payroll for Crew Venture LLC (Saudi Arabia) in riyals and INR, with India statutory compliance (PF, ESIC, labour laws) and audit readiness.</li>
+        <li>Handle invoicing, billing and timesheet tracking with internal finance teams.</li>
+        <li>Manage SLAs and day-to-day client management across 8+ client accounts in the tech industry.</li>
+        <li>Validate and audit timesheets, and prepare attendance for billing.</li>
+        <li>Audit and validate invoices before they go out, with a billing turnaround of 3 working days.</li>
+        <li>Lead budgeting, cost optimisation and workforce planning tied to growth targets.</li>
+        <li>Lead the performance management system: KRA setting, appraisal cycles and productivity tracking.</li>
+        <li>Support talent management, succession planning and restructuring.</li>
+        <li>Build HR MIS, headcount, attrition and performance reports for leadership decisions.</li>
+        <li>Drive engagement and retention work to reduce attrition, plus process automation and HR transformation.</li>
+      </ul>
+    </li>
+    <li>
+      <h3>Assistant Manager, Human Resources</h3>
+      <p class="org">Datar Security Service Group, Delhi. Jun 2020 to Oct 2021</p>
+      <div class="span"><i style="width:25%"></i></div>
+      <details><summary>See details</summary><ul>
+        <li>Managed HR operations, compliance and employee relations for a workforce of 1000+ in the private security industry.</li>
+        <li>Handled payroll inputs, attendance and statutory compliance.</li>
+        <li>Supported leadership with workforce planning and HR strategy.</li>
+      </ul></details>
+    </li>
+    <li>
+      <h3>HR Business Partner</h3>
+      <p class="org">Securajob (RPO, Securagrup), Delhi. Aug 2018 to Apr 2020</p>
+      <div class="span"><i style="width:33%"></i></div>
+      <details><summary>See details</summary><ul>
+        <li>Gave HR consulting and business partnering support to multiple client organisations.</li>
+        <li>Managed employee relations, HR policies and workforce reporting.</li>
+        <li>Worked with management on performance, engagement and retention.</li>
+      </ul></details>
+    </li>
+    <li>
+      <h3>Sr. Executive, HR, then Assistant Manager, HR (promoted)</h3>
+      <p class="org">Premier Shield Pvt. Ltd., Delhi. May 2016 to Aug 2018</p>
+      <div class="span"><i style="width:45%"></i></div>
+      <details><summary>See details</summary><ul>
+        <li>Ran HR operations, payroll processing and statutory compliance.</li>
+        <li>Put performance management systems and HR policy frameworks in place.</li>
+        <li>Handled vendor coordination, billing and HR budgeting.</li>
+        <li>Led recruitment, onboarding and engagement programmes.</li>
+      </ul></details>
+    </li>
+    <li>
+      <h3>HR Recruiter, HR Executive, Senior HR Executive</h3>
+      <p class="org">Mas Call Net India Pvt. Ltd. (Vodafone), Delhi. Jun 2013 to May 2016</p>
+      <div class="span"><i style="width:59%"></i></div>
+      <details><summary>See details</summary><ul>
+        <li>Managed end-to-end recruitment for non-IT roles.</li>
+        <li>Ran onboarding, induction and documentation.</li>
+        <li>Tracked attendance, payroll inputs and HR administration.</li>
+      </ul></details>
+    </li>
+  </ol>
+</section>
+
+<section id="strengths">
+  <h2>What I do</h2>
+  <p class="lede">The work I'm trusted with most often.</p>
+  <div class="grid">
+    <div class="box"><h3>People and business</h3><ul>
+      <li>HR business partnering</li><li>Workforce planning and org development</li><li>Talent acquisition and succession planning</li><li>Employee engagement and relations</li><li>Partnering with leadership on HR strategy</li><li>Talent management and organisational restructuring</li><li>Retention strategies and attrition reduction</li><li>HR consulting for multiple client organisations</li></ul></div>
+    <div class="box"><h3>Operations and compliance</h3><ul>
+      <li>HR operations and employee lifecycle</li><li>HR policy creation, implementation and documentation</li><li>Labour law validation</li><li>Global payroll and statutory compliance</li><li>Performance management systems</li><li>Client management and SLA handling</li><li>Vendor and stakeholder management</li></ul></div>
+    <div class="box"><h3>Finance and data</h3><ul>
+      <li>Invoicing, billing and finance coordination</li><li>Invoice audit and validation</li><li>Timesheet validation and audit</li><li>Attendance preparation for billing</li><li>Budgeting and cost optimisation</li><li>HR analytics, MIS and reporting</li><li>HRIS and process automation</li></ul></div>
+  </div>
+</section>
+
+<section id="global">
+  <h2>Global work</h2>
+  <p class="lede">Work beyond India, and where I can take it next.</p>
+  <div class="grid">
+    <div class="box"><h3>Global payroll</h3><p>Handled payroll for Crew Venture LLC, a Saudi Arabia based company, in riyals and INR.</p></div>
+    <div class="box"><h3>International teams</h3><p>Worked with Talkdesk (US-based) and Crew Venture (Saudi Arabia).</p></div>
+    <div class="box"><h3>Compliance</h3><p>India statutory compliance: PF, ESIC and labour laws, with HR policies validated against labour law.</p></div>
+    <div class="box"><h3>Relocation</h3><p>Open to relocate anywhere. Indian citizen, work authorization in India only; visa sponsorship needed elsewhere.</p></div>
+  </div>
+</section>
+
+<section id="results">
+  <h2>Results</h2>
+  <ul class="wins">
+    <li>Aligned HR operations with business strategy in a fast-growing tech company, contributing to efficiency gains.</li>
+    <li>Improved payroll and statutory compliance accuracy with structured, audit-ready processes, across a payroll of 500+ employees.</li>
+    <li>Led the full rollout of a performance management system, giving clearer visibility and more transparent appraisals.</li>
+    <li>Streamlined invoicing and HR-finance coordination, cutting turnaround time and improving billing accuracy, with a 3 working day billing turnaround across 8+ client accounts.</li>
+    <li>Strengthened engagement and retention initiatives, leading to a more stable workforce.</li>
+  </ul>
+</section>
+
+<section id="billing">
+  <h2>Billing audit</h2>
+  <p class="lede">How I check billing before it reaches a client, and follow it afterwards.</p>
+  <div class="grid">
+    <div class="box"><h3>Hours</h3><ul>
+      <li>Verify timesheets against actual working hours</li>
+      <li>Validate billable hours against the agreed monthly billing hours</li>
+      <li>Prepare attendance for billing</li></ul></div>
+    <div class="box"><h3>Invoices and payments</h3><ul>
+      <li>Identify over-billing and under-billing</li>
+      <li>Check pending and missed bills</li>
+      <li>Verify invoice calculations, details and payment terms</li>
+      <li>Track invoice submission and payment status</li></ul></div>
+  </div>
+</section>
+
+<section id="background">
+  <h2>Background</h2>
+  <div class="two" style="margin-top:20px">
+    <dl>
+      <dt>Education</dt>
+      <dd>MBA, Human Resources Management, NIILM University</dd>
+      <dd>BBA, Burdwan University</dd>
+      <dt>Languages</dt>
+      <dd>English, Hindi, Bengali, Tamil</dd>
+    </dl>
+    <dl>
+      <dt>Tools</dt>
+      <dd>HRIS: Workday and other HR systems</dd>
+      <dd>Payroll: QuickBooks, KEKA</dd>
+      <dd>Office: advanced Excel, Word, PowerPoint</dd>
+      <dd>Reporting: SQL (basic), MIS reports, HR dashboards</dd>
+    </dl>
+  </div>
+</section>
+<section id="contact">
+  <h2>Contact</h2>
+  <p class="lede">Open to conversations about HR business partnering, HR operations and HR transformation roles.</p>
+  <div class="grid">
+    <div class="box"><h3>Email</h3><a href="mailto:mamahiway.09@gmail.com">mamahiway.09@gmail.com</a></div>
+    <div class="box"><h3>LinkedIn</h3><a href="https://linkedin.com/in/maheshwari-asary-b8327b3b5" rel="noopener">maheshwari-asary-b8327b3b5</a></div>
+    <div class="box"><h3>Phone</h3><a href="tel:+918882698142">+91 88826 98142</a></div>
+    <div class="box"><h3>Based in</h3>Noida, India</div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">
+  Get in touch: <a href="mailto:mamahiway.09@gmail.com">mamahiway.09@gmail.com</a> or <a href="https://linkedin.com/in/maheshwari-asary-b8327b3b5" rel="noopener">LinkedIn</a>.
+</div></footer>
+</body>
+</html>
